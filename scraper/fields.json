@@ -1,0 +1,79 @@
+[
+  {
+    "name": "__EVENTTARGET",
+    "label": "__EVENTTARGET",
+    "type": "hidden",
+    "pattern": null,
+    "required": false
+  },
+  {
+    "name": "__EVENTARGUMENT",
+    "label": "__EVENTARGUMENT",
+    "type": "hidden",
+    "pattern": null,
+    "required": false
+  },
+  {
+    "name": "__VIEWSTATE",
+    "label": "__VIEWSTATE",
+    "type": "hidden",
+    "pattern": null,
+    "required": false
+  },
+  {
+    "name": "__VIEWSTATEGENERATOR",
+    "label": "__VIEWSTATEGENERATOR",
+    "type": "hidden",
+    "pattern": null,
+    "required": false
+  },
+  {
+    "name": "__VIEWSTATEENCRYPTED",
+    "label": "__VIEWSTATEENCRYPTED",
+    "type": "hidden",
+    "pattern": null,
+    "required": false
+  },
+  {
+    "name": "__EVENTVALIDATION",
+    "label": "__EVENTVALIDATION",
+    "type": "hidden",
+    "pattern": null,
+    "required": false
+  },
+  {
+    "name": "ctl00_ContentPlaceHolder1_txtadharno",
+    "label": "ctl00_ContentPlaceHolder1_txtadharno",
+    "type": "text",
+    "pattern": null,
+    "required": false
+  },
+  {
+    "name": "ctl00_ContentPlaceHolder1_txtownername",
+    "label": "ctl00_ContentPlaceHolder1_txtownername",
+    "type": "text",
+    "pattern": null,
+    "required": false
+  },
+  {
+    "name": "ctl00_ContentPlaceHolder1_chkDecarationA",
+    "label": "ctl00_ContentPlaceHolder1_chkDecarationA",
+    "type": "checkbox",
+    "pattern": null,
+    "required": false
+  },
+  {
+    "name": "ctl00_ContentPlaceHolder1_btnValidateAadhaar",
+    "label": "ctl00_ContentPlaceHolder1_btnValidateAadhaar",
+    "type": "submit",
+    "pattern": null,
+    "required": false
+  },
+  {
+    "name": "checkbox",
+    "label": "",
+    "type": "checkbox",
+    "pattern": null,
+    "required": false
+  }
+]
